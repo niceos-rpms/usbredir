@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "usbredir-0.15.0.tar.gz",
+      "gost12": "80dc4a6f508e7cc2954475f117d05edab61d585f9a2830752fceb5f0efc3f29d",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "usbredir-0.15.0.tar.gz",
+      "remote_url": null,
+      "sha256": "82ae882fcd273e800f3141bf8c820d08aa4e5193e85878575b3721c64f7234fe",
+      "size": 86739,
+      "token": "usbredir-0.15.0.tar.gz",
+      "wanted": "usbredir-0.15.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "usbredir",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.15.0-1",
+    "name": "usbredir",
+    "release": "1",
+    "version": "0.15.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "usbredir.spec",
+    "gost12": "b6902905ca20570f32beb00a0ee596182ef0e956e0b7af3edc5f06fdd1721b24",
+    "preprocessed_sha256": "76fce6327a9b785cce6d70caf28bf103d6950322f58ebf431510968f5fae459c",
+    "sha256": "00ec3db59025b7a86559a1625c269fbaf156bdda7afed784a33997f8ff2fc983"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/spice/usbredir"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "usbredir",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "usbredir"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.15.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "00ec3db59025b7a86559a1625c269fbaf156bdda7afed784a33997f8ff2fc983"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c192a41ba19806c71b9667d717a9837957f7e1e3e46c50318bf2c41d36b64499"
+        }
+      ],
+      "purl": "pkg:rpm/usbredir@0.15.0-1",
+      "type": "library",
+      "version": "0.15.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "82ae882fcd273e800f3141bf8c820d08aa4e5193e85878575b3721c64f7234fe"
+        }
+      ],
+      "name": "usbredir-0.15.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "usbredir-0.15.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "usbredir-0.15.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://gitlab.freedesktop.org/spice/usbredir"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "usbredir",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "usbredir"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.15.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "00ec3db59025b7a86559a1625c269fbaf156bdda7afed784a33997f8ff2fc983"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "c192a41ba19806c71b9667d717a9837957f7e1e3e46c50318bf2c41d36b64499"
+        }
+      ],
+      "purl": "pkg:rpm/usbredir@0.15.0-1",
+      "type": "library",
+      "version": "0.15.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

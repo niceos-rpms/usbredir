@@ -1,0 +1,102 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:usbredir:usbredir:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "gcc",
+      "meson",
+      "pkgconfig",
+      "pkgconfig(gio-unix-2.0) >= 2.44",
+      "pkgconfig(glib-2.0) >= 2.44",
+      "pkgconfig(libusb-1.0) >= 1.0.9"
+    ],
+    "Requires": [
+      "libusbredir = 0.15.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/usbredir@0.15.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "c192a41ba19806c71b9667d717a9837957f7e1e3e46c50318bf2c41d36b64499",
+  "metadata_format": 2,
+  "package_dir": "usbredir",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/usbredir.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "usbredir-0.15.0.tar.gz",
+        "gost12": "80dc4a6f508e7cc2954475f117d05edab61d585f9a2830752fceb5f0efc3f29d",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "usbredir-0.15.0.tar.gz",
+        "remote_url": null,
+        "sha256": "82ae882fcd273e800f3141bf8c820d08aa4e5193e85878575b3721c64f7234fe",
+        "size": 86739,
+        "token": "usbredir-0.15.0.tar.gz",
+        "wanted": "usbredir-0.15.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "0.15.0-1",
+    "gost12": "b6902905ca20570f32beb00a0ee596182ef0e956e0b7af3edc5f06fdd1721b24",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "usbredir",
+    "preprocessed_sha256": "76fce6327a9b785cce6d70caf28bf103d6950322f58ebf431510968f5fae459c",
+    "release": "1",
+    "sha256": "00ec3db59025b7a86559a1625c269fbaf156bdda7afed784a33997f8ff2fc983",
+    "summary": "USB network redirection protocol libraries",
+    "url": "https://gitlab.freedesktop.org/spice/usbredir",
+    "version": "0.15.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "gitlab.freedesktop.org"
+    ]
+  }
+}
